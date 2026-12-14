@@ -1,0 +1,10 @@
+# exemplo usado no video
+i 10
+i 20
+i 30
+i 40
+i 50
+i 25
+b 25
+r 40
+r 50
