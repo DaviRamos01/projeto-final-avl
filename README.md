@@ -69,4 +69,4 @@ Saída:
 
 ## Uso de IA
 
-"Código desenvolvido com auxílio de IA (Claude) para agilizar processos repetitivos. Isso não limitou o meu aprendizado nem a minha experiência ao longo do trabalho.
+Código desenvolvido com auxílio de IA (Claude) para agilizar processos repetitivos. Isso não limitou o meu aprendizado nem a minha experiência ao longo do trabalho.
